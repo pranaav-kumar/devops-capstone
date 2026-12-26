@@ -1,0 +1,2 @@
+# Python packages the app needs; pip installs them from this file 
+flask
